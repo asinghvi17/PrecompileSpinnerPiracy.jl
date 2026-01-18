@@ -1,0 +1,22 @@
+# Julia generated files
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+Manifest.toml
+
+# Build artifacts
+/docs/build/
+/deps/deps.jl
+/deps/build.log
+/deps/usr/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

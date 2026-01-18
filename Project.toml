@@ -1,0 +1,10 @@
+name = "PrecompileSpinnerPiracy"
+uuid = "f8e4b7c3-2d1a-4e6f-9c8b-0a5d3e7f1b2c"
+authors = ["Anshul Singhvi"]
+version = "0.1.0"
+
+[deps]
+Pkg = "44cfe95a-1eb2-52ea-b672-e2afdf69b78f"
+
+[compat]
+julia = "1.10"
